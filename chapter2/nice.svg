@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="600"
+     height="600"
+     viewBox="0 0 600 600">
+
+  <g fill="none"
+     stroke="#800080"
+     stroke-width="8"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <!-- hull -->
+    <path d="M110 430 L490 430 L430 510 L180 510 Z" />
+
+    <!-- mast -->
+    <path d="M300 430 L300 90" />
+
+    <!-- left sail -->
+    <path d="M285 120 L285 390 L130 390 Z" />
+
+    <!-- right sail -->
+    <path d="M315 145 L315 390 L465 390 Z" />
+
+    <!-- small flag -->
+    <path d="M300 90 L390 120 L300 150" />
+
+    <!-- cabin -->
+    <path d="M235 430 L250 365 L370 365 L395 430" />
+
+    <!-- cabin windows -->
+    <path d="M270 390 L300 390 L300 415 L270 415 Z" />
+    <path d="M325 390 L355 390 L355 415 L325 415 Z" />
+
+    <!-- bow detail -->
+    <path d="M430 430 L520 395" />
+
+    <!-- asymmetric rail -->
+    <path d="M150 430 L150 405 L205 405" />
+
+    <!-- water -->
+    <path d="M60 540
+             C110 515 160 565 210 540
+             C260 515 310 565 360 540
+             C410 515 460 565 540 535" />
+
+    <path d="M90 575
+             C145 550 195 595 250 570
+             C305 545 355 595 410 570
+             C465 545 500 580 550 560" />
+
+    <!-- sun -->
+    <circle cx="485" cy="115" r="45" />
+
+    <!-- sun rays -->
+    <path d="M485 45 L485 20" />
+    <path d="M485 185 L485 210" />
+    <path d="M415 115 L390 115" />
+    <path d="M555 115 L580 115" />
+    <path d="M435 65 L415 45" />
+    <path d="M535 65 L555 45" />
+    <path d="M435 165 L415 185" />
+    <path d="M535 165 L555 185" />
+
+  </g>
+</svg>
